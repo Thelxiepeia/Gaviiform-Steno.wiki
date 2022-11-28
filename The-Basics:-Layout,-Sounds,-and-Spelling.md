@@ -1,3 +1,6 @@
+```diff
+@@ Under construction. Not done. @@
+```
 # Layout
 Use the canonical English-language Ward Stone Ireland steno layout: STKPWHRAOEUFRPBLGTSDZ.
 * Non-vowel keys on the left side of the keyboard are referred to as "initial-side keys" or "initial [letter]." For example, "initial S" is the S key on the left of the keyboard. "Initial-side S" refers to that same key as well.
@@ -29,10 +32,13 @@ The way I write focuses more on how words are spelled than most other theories. 
     * H**u**go, E**u**nice, **U**lysses: long U
   * Whenever a word of part of a word does not sound like the name of a vowel, it would be written with a short vowel. Keep in mind that some theories have very, very different rules for how to write vowel sounds outside of the typical long vowels. I think of it very simply: If it isn't long, it is short. I rely on spelling for differentiation when necessary or as it suits me.
     * D**a**n, **A**rnold, Eliz**a**beth: short A
-    * R**o*ss, **O**ctavia, Madis**o**n: short O
+    * R**o**ss, **O**ctavia, Madis**o**n: short O
     * B**e**th, T**e**d, N**e**ll: short E
     * Attic**u**s, B**u**ffy, P**u**ppycat : short U
 
 
 # Spelling
-The way I write focuses more on how woare spelled than most other theories. 
+The way I write focuses more on how words are spelled than most other theories. 
+```diff
+@@ Under construction. Not done. @@
+```
