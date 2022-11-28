@@ -24,21 +24,28 @@ Use the canonical English-language Ward Stone Ireland steno layout: STKPWHRAOEUF
 
 # Sounds
 The way I write focuses more on how words are spelled than most other theories. But phonetics are still important! It is easiest to start by explaining vowels.
+## Vowel Sounds
 * Vowel keys are either "long" or "short." Some English-speakers were taught that vowels can be "long" or "short" from their early days of literacy building. Some were not. 
   * For our purposes, long vowels are instances in which the vowels are pronounced like the name of a letter. Any time a word or part of a word sounds like the name of a vowel--"A," "E," "I," "O," or "U"--it would be written with a long vowel. I'll use proper nouns to illustrate them since it is slightly easier to ensure a standard pronunciation that way.
-    * K**a**te, Gr**a**ce, J**a**ke: long A
-    * J**o**e, Chl**o**e, Dak**o**ta: long O
-    * Jol**e**ne, R**ee**se, L**ee**: long E
-    * H**u**go, E**u**nice, **U**lysses: long U
+    * K**a**te, Gr**a**ce, J**a**ke: long A (`AEU`)
+    * J**o**e, Chl**o**e, Dak**o**ta: long O (`OE`)
+    * Jol**e**ne, R**ee**se, L**ee**: long E (`AOE`)
+    * H**u**go, E**u**nice, **U**lysses: long U (`AOU`)
   * Whenever a word of part of a word does not sound like the name of a vowel, it would be written with a short vowel. Keep in mind that some theories have very, very different rules for how to write vowel sounds outside of the typical long vowels. I think of it very simply: If it isn't long, it is short. I rely on spelling for differentiation when necessary or as it suits me.
-    * D**a**n, **A**rnold, Eliz**a**beth: short A
-    * R**o**ss, **O**ctavia, Madis**o**n: short O
-    * B**e**th, T**e**d, N**e**ll: short E
-    * Attic**u**s, B**u**ffy, P**u**ppycat : short U
+    * D**a**n, **A**rnold, Eliz**a**beth: short A (`A`)
+    * R**o**ss, **O**ctavia, Madis**o**n: short O (`O`)
+    * B**e**th, T**e**d, N**e**ll: short E (`E`)
+    * Attic**u**s, B**u**ffy, P**u**ppycat : short U (`U`)
 
+### Special Vowel Sound
+* One vowel-sound combination that I consider when writing is neither short nor long. It is the "oo" sound you hear in "boo."
+  * b**oo,** C**oo**per, but also J**u**ne, L**u**cy: `AO`
 
 # Spelling
-The way I write focuses more on how words are spelled than most other theories. 
+The way I write focuses more on how words are spelled than most other theories. Theories like this are sometimes called "orthographic." 
+* For example, I write the sole vowel sound in "boo" with `AO`. That vowel sound is typically spelled "oo" in English. I write "door" with `AO` as well, although it is not pronounced this way. This is a somewhat extreme example of a theory's orthographic potential.
+* A less extreme example of orthography's influence on my theory is how I write the word "rough." The vowel sound in that word is not a long U. It is spelled with an O. Therefore, I write it with `OU`: `ROUF`. "Ruff," like the sound a dog makes or a ruffled edge to something, is `RUF`.
+
 ```diff
 @@ Under construction. Not done. @@
 ```
