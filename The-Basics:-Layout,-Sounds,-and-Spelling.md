@@ -22,8 +22,17 @@ Use the canonical English-language Ward Stone Ireland steno layout: STKPWHRAOEUF
 # Sounds
 The way I write focuses more on how words are spelled than most other theories. But phonetics are still important! It is easiest to start by explaining vowels.
 * Vowel keys are either "long" or "short." Some English-speakers were taught that vowels can be "long" or "short" from their early days of literacy building. Some were not. 
-  * For our purposes, long vowels are instances in which the vowels are pronounced like the name of a letter. Any time a word or part of a word sounds like the name of a vowel--"A," "E," "I," "O," or "U"--it would be written with a long vowel.
-  * Whenever a word of part of a word does not sound like the name of a vowel, it would be written with a short vowel.
+  * For our purposes, long vowels are instances in which the vowels are pronounced like the name of a letter. Any time a word or part of a word sounds like the name of a vowel--"A," "E," "I," "O," or "U"--it would be written with a long vowel. I'll use proper nouns to illustrate them since it is slightly easier to ensure a standard pronunciation that way.
+    * K**a**te, Gr**a**ce, J**a**ke: long A
+    * J**o**e, Chl**o**e, Dak**o**ta: long O
+    * Jol**e**ne, R**ee**se, L**ee**: long E
+    * H**u**go, E**u**nice, **U**lysses: long U
+  * Whenever a word of part of a word does not sound like the name of a vowel, it would be written with a short vowel. Keep in mind that some theories have very, very different rules for how to write vowel sounds outside of the typical long vowels. I think of it very simply: If it isn't long, it is short. I rely on spelling for differentiation when necessary or as it suits me.
+    * D**a**n, **A**rnold, Eliz**a**beth: short A
+    * R**o*ss, **O**ctavia, Madis**o**n: short O
+    * B**e**th, T**e**d, N**e**ll: short E
+    * Attic**u**s, B**u**ffy, P**u**ppycat : short U
+
 
 # Spelling
-The way I write focuses more on how words are spelled than most other theories. 
+The way I write focuses more on how woare spelled than most other theories. 
