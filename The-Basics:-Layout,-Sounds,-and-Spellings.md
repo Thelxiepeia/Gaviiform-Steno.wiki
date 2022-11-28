@@ -1,5 +1,6 @@
 The way I write focuses more on how words are spelled than most other theories.
 
+# Layout
 Use the canonical English-language Ward Stone Ireland steno layout: STKPWHRAOEUFRPBLGTSDZ.
 * Non-vowel keys on the left side of the keyboard are referred to as "initial-side keys" or "initial [letter]." For example, "initial S" is the S key on the left of the keyboard. "Initial-side S" refers to that same key as well.
 * Non-vowel keys on the right side of the keyboard are referred to as "final-side keys" or "final [letter]." For example, "final S" is the S key on the right of the keyboard. "Final-side S" refers to that same key as well.
