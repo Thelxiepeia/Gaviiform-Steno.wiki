@@ -44,7 +44,7 @@ The way I write focuses more on how words are spelled than most other theories. 
 # Spelling
 The way I write focuses more on how words are spelled than most other theories. Theories like this are sometimes called "orthographic." 
 * For example, I write the sole vowel sound in "boo" with `AO`. That vowel sound is typically spelled "oo" in English. I write "door" with `AO` as well, although it is not pronounced this way. This is a somewhat extreme example of a theory's orthographic potential.
-* A less extreme example of orthography's influence on my theory is how I write the word "rough." The vowel sound in that word is not a long U. It is spelled with an O. Therefore, I write it with `OU`: `ROUF`. "Ruff," like the sound a dog makes or a ruffled edge to something, is `RUF`.
+* A less extreme example of orthography's influence on my theory is how I write the word "rough." The vowel sound in that word is not a long U. It is not a long O. It is spelled with a U and an O. Therefore, I write it with `OU`: `ROUF`. "Ruff," like the sound a dog makes or a ruffled edge to something, is `RUF`.
 
 ```diff
 @@ Under construction. Not done. @@
